@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Rose Day Sweetu ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+    text-align:center;
+    color:#fff;
+}
+
+.container{
+    padding:20px;
+}
+
+.letter{
+    background:rgba(255,255,255,0.2);
+    padding:20px;
+    border-radius:15px;
+    margin-top:40px;
+}
+
+button{
+    background:#ff3366;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    font-size:18px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff0033;
+}
+
+#main{
+    display:none;
+}
+
+img{
+    width:80%;
+    max-width:300px;
+    border-radius:15px;
+    margin:15px 0;
+    box-shadow:0 0 10px #fff;
+}
+
+.poem{
+    background:rgba(0,0,0,0.3);
+    padding:15px;
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgmusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<div class="letter" id="letter">
+<h2>💌 For My Sweetu 💌</h2>
+
+<p>
+Meri zindagi ka sabse pyaara hissa ho tum ❤️  
+Is letter ke baad tumhe ek surprise milega 😘  
+Ready ho meri jaan? 💕
+</p>
+
+<button onclick="openLove()">Open My Heart 💖</button>
+</div>
+
+<div id="main">
+
+<h1>🌹 Happy Rose Day 🌹</h1>
+
+<h2>Rashi Vishwakarma ❤️</h2>
+<p>From Tushar (Buddyi) 😎💕</p>
+
+<img src="sweetu.jpg" alt="Sweetu">
+
+<div class="poem">
+
+<p>
+Sweetu ❤️ <br>
+Teri short si hair style aur wo pyaari si aankhein 👀✨ <br>
+Dil ko bina bole hi chura leti hain 💕 <br><br>
+
+Tu saamne ho na ho, <br>
+Par har pal meri duniya me tu hi rehti hai 🌍❤️ <br><br>
+
+Happy Rose Day meri jaan 🌹 <br>
+— Tumhara Buddyi 😘
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+function openLove(){
+document.getElementById("letter").style.display="none";
+document.getElementById("main").style.display="block";
+
+document.getElementById("bgmusic").play();
+}
+</script>
+
+</body>
+</html>
